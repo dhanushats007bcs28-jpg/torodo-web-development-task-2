@@ -18,9 +18,11 @@ function toMinutes(t) {
 }
 
 function format(total) {
-  var h = Math.floor(total / 60);
-  var m = total % 60;
-  return h + ':' + m;
+  const h = Math.floor(total / 60);
+  const m = total % 60;
+
+  return String(h).padStart(2, '0') + ':' +
+         String(m).padStart(2, '0');
 }
 
 function nextAfter(list, nowMinutes) {
