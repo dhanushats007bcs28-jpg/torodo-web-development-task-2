@@ -123,9 +123,16 @@ table.fares { width: 100%; border-collapse: collapse; background: #fff; }
 .fares th, .fares td { padding: .45rem .6rem; text-align: left; border-bottom: 1px solid var(--line); }
 .download { display: inline-block; margin-top: .5rem; font-weight: 600; }
 
+
 /* Jetties */
 .jetty-photo { margin: 0 0 1rem; }
-.jetty-photo img { width: 100%; height: 260px; border-radius: 14px; display: block; }
+.jetty-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+
 .jetty-photo figcaption { font-size: .9rem; color: var(--muted); margin-top: .35rem; }
 .jump { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .jump a {
